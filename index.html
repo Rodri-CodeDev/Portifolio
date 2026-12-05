@@ -3,10 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio</title>
+    <meta name="discription" content="Desenvolvedor full stack em formação, construindo projetos reais com JavaScript, React, Node.js e SQL.">
+    <title>Rodrigo | Desenvolvedor Full Stack</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <h1>Olá, eu sou Rodrigo </h1>
-    <p>Este é o inicio do meu portfólio fullstack.</p>
+    <!--Cabeçalho como o nome e menu de navegação-->
+    <header>
+        <a href="#inicio" class="logo">Rodrigo</a>
+
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+<!--Conteúdo principal da página-->
+<main>
+
+    <!--Apresentação-->
+    <section id="inicio">
+        <h1>Olá, eu me chamo Rodrigo</h1>
+        <p>Desenvolvedor full stack em formação, Construindo projetos reais com JavaScript, React, Node.js e SQL</p>
+        <a href="#projetos">Ver projetos</a>
+    </section>
+
+    <!--Sobre mim-->
+    <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>Sou formado em Análise e Desenvolvimento de Sistemas (ADS) e apaixonado por tecnologia e desenvolvimento de software. Busco me tornar um Desenvolvedor Full Stack, aprimorando meus conhecimentos em JavaScript, SQL e outras tecnologias, sempre focado em aprendizado contínuo, inovação e criação de soluções eficientes.</p>       
+    </section>
+
+    <!--Projetos(depois virão do banco de dados)-->
+    <section id="projetos">
+        <h2>Projetos</h2>
+
+        <article>
+            <h3>Nome do projeto 1</h3>
+            <p>descrição curta do que o projeto faz e das tecnologias usadas.</p>
+            <a href="#">Ver código no GitHub</a>
+        </article>
+
+        <article>
+            <h3>Nome do projeto 2</h3>
+            <p>Descrição curta do que o projeto faz e das tecnologias usadas.</p>
+            <a href="#">Ver código no GitHub</a>
+        </article>
+    </section>
+
+    <!--Habilidades-->
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Git e GitHub</li>
+        </ul>
+    </section>
+
+    <!--Contato-->
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Vamos conversar? Preencha o formulário ou me encontre nas redes abaixo.</p>
+        <form action="#" method="post">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea type="mensagem" name="mensagem" rows="5" required></textarea>
+
+            <button type="submit">Enviar mensagem</button>
+        </form>
+    </section>
+</main>
+
+<!--Rodapé-->
+<footer>
+    <p>&copy; 2026 Rodrigo Ramos da Silva. Todos os direitos reservados.</p>
+    <ul>
+        <li><a href="https://github.com/Rodri-CodeDev">GitHub</a></li>
+        <li><a href="#">LinkedIn</a></li>
+    </ul>
+</footer>
+
+<script src="JS/script.js"></script>
+
 </body>
 </html>
